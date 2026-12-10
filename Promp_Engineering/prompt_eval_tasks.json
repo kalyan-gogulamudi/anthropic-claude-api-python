@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Write a function that takes a list of dictionaries representing sales records (each with 'product', 'quantity', and 'price' keys) and returns a new dictionary summarizing total revenue per product, sorted by revenue in descending order.",
+    "difficulty": "easy",
+    "category": "data_processing"
+  },
+  {
+    "task": "Write a function that accepts a string containing nested parentheses, brackets, and curly braces, and returns True if all opening delimiters are properly closed in the correct order, and False otherwise. The function should also handle edge cases like empty strings and strings with no delimiters.",
+    "difficulty": "medium",
+    "category": "algorithm"
+  },
+  {
+    "task": "Write a function that uses boto3 to scan all EC2 instances across multiple AWS regions (provided as a list), identifies instances that have been in a 'stopped' state and have no 'LastUsed' tag or whose 'LastUsed' tag value is older than a given number of days, and returns a structured report as a list of dictionaries containing instance ID, region, instance type, and days since last used.",
+    "difficulty": "hard",
+    "category": "aws"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Write a Python function that takes an S3 bucket name and a prefix string, then uses boto3 to list all object keys in that bucket matching the prefix and returns them as a list of strings.",
+    "format": "python"
+  },
+  {
+    "task": "Write a JSON object representing an IAM policy that allows a user to read objects from a specific S3 bucket named 'my-data-bucket' but denies the ability to delete any objects.",
+    "format": "json"
+  },
+  {
+    "task": "Write a regex pattern that matches a valid Amazon Resource Name (ARN) in the format arn:partition:service:region:account-id:resource, where each segment is separated by a colon.",
+    "format": "regex"
+  }
+]
